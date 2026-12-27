@@ -1,0 +1,61 @@
+{
+  "skills": {
+    "api-error-handling": {
+      "commit": "2f4f79f84d87bb52fa492874e2584be67ad04196",
+      "computedHash": "91239e07a94676a37de151e454c3510d321ce2cb0cad98d788b3b6d95934a5a1",
+      "skillPath": "plugins/api-error-handling/skills/api-error-handling/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "aspnet-core-api": {
+      "commit": "a574538557de83618e913e5aac2b43044f463e50",
+      "computedHash": "0268a386d4228c18cda4837b504be3cf640376d37d4effe557eada0c3c5472e8",
+      "skillPath": ".agents/skills/aspnet-core-api/SKILL.md",
+      "source": "afonsoft/VideoChat",
+      "sourceType": "github"
+    },
+    "csharp-best-practices": {
+      "commit": "7a51686b9ee61d7909740bd044503789b3409164",
+      "computedHash": "ddc6146a7fb9c97b0d5b4018196d41e9566cdb116d43e761a2f1ac21f5d89dc0",
+      "skillPath": ".agents/skills/csharp-best-practices/SKILL.md",
+      "source": "NetFabric/NetFabric.Numerics",
+      "sourceType": "github"
+    },
+    "dotnet-clean-architecture": {
+      "commit": "2a9c06db452fc70f11d84f29f2076ec54b2cc7c3",
+      "computedHash": "f4078acecffe91a9a3d96acfefc529ca44a81efcb956ab77640df34c2244c293",
+      "skillPath": "skills/engineering/dotnet-clean-architecture/SKILL.md",
+      "source": "orrrrli/clawd-harness",
+      "sourceType": "github"
+    },
+    "dotnet-ef-core": {
+      "commit": "4972bfa1490865fee8f7dfcedf7f0fd1c60bf4e5",
+      "computedHash": "6b3e7374248058623d95da24f317cae74475dc311b191319f11b72f860c63013",
+      "skillPath": "skills/dotnet/dotnet-ef-core/SKILL.md",
+      "source": "CreativeCodersTeam/ai-store",
+      "sourceType": "github"
+    },
+    "dotnet-testing": {
+      "commit": "fd24c52473b4fba0c2ede3d2a975c41f56ae9b1b",
+      "computedHash": "5346fe54fa01131b8c1fdfc42f445ce4bd9e1c852dc5596c2b0fb131aeb7e8d9",
+      "skillPath": "skills/dotnet-testing/SKILL.md",
+      "source": "iamBrzDev/enterprise-agent-skills",
+      "sourceType": "github"
+    },
+    "rest-api-design": {
+      "commit": "4498d6dff1a196ea7a6a516df9f9daeb92476518",
+      "computedHash": "5db997725fbf99724444bb9e508502e36f47b4d6dbb1af1758fc892abc8a1342",
+      "skillPath": "skills/api-design/rest-api-design/SKILL.md",
+      "source": "swadhinbiswas/SKILLS",
+      "sourceType": "github"
+    },
+    "scalar-api-reference": {
+      "commit": "63c27efece3ddccbd467c90f7f662644d36d02f7",
+      "computedHash": "b607848eb0a0ff986adfea2616e5491c8cddcfd587bd78779e64918653c506ff",
+      "skillPath": ".agents/skills/scalar-api-reference/SKILL.md",
+      "source": "scalar/scalar",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
